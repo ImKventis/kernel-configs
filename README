@@ -1,0 +1,5 @@
+My own kernel configurations targetting x86_64-v3
+All configs expect the kernel signing key (CONFIG_MODULE_SIG_KEY) to already be generated at /usr/src/signing_key.pem
+
+- Asumi: Desktop usage
+- Nina: Server usage
